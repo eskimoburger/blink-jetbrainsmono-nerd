@@ -1,0 +1,16 @@
+/* JetBrainsMono Nerd Font (Mono) for Blink Shell
+ * Save in Blink as font name: JetBrainsMono Nerd Font
+ * Files served from: github.com/eskimoburger/blink-jetbrainsmono-nerd
+ */
+@font-face {
+    font-family: "JetBrainsMono Nerd Font";
+    font-style: normal;
+    font-weight: 400;
+    src: url('https://raw.githubusercontent.com/eskimoburger/blink-jetbrainsmono-nerd/main/JetBrainsMonoNerdFontMono-Regular.ttf') format('truetype');
+}
+@font-face {
+    font-family: "JetBrainsMono Nerd Font";
+    font-style: normal;
+    font-weight: 700;
+    src: url('https://raw.githubusercontent.com/eskimoburger/blink-jetbrainsmono-nerd/main/JetBrainsMonoNerdFontMono-Bold.ttf') format('truetype');
+}
